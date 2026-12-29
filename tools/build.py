@@ -611,7 +611,7 @@ assert nsub == 1, nsub
 selector = '''  <div style="margin-left:auto;display:flex;align-items:center;gap:8px;padding:8px 0;">
     <span style="font-size:12px;color:rgba(255,255,255,0.75);font-weight:600;">Mes:</span>
     <select id="globalMonth" onchange="setMonth(this.value)" style="background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.35);border-radius:6px;color:#fff;padding:6px 10px;font-size:12.5px;font-weight:600;cursor:pointer;">
-      <option value="dic" style="color:#1a1a2e;">Diciembre 2026 (1–17)</option>
+      <option value="dic" style="color:#1a1a2e;">Diciembre 2026 (1–28)</option>
       <option value="nov" style="color:#1a1a2e;">Noviembre 2026</option>
       <option value="oct" style="color:#1a1a2e;">Octubre 2026</option>
       <option value="sep" style="color:#1a1a2e;">Septiembre 2026</option>
